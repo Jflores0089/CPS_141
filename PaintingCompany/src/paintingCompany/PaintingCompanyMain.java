@@ -1,5 +1,5 @@
 package paintingCompany;
-
+import javax.swing.JOptionPane;
 import java.util.Scanner;
 
 /**
@@ -38,19 +38,19 @@ public class PaintingCompanyMain {
 		boolean isValid = true;
 		
 		// Entry prompts to user introducing the company and our offers
-		System.out.println("Welcome to the Java Painting Company!");
-		System.out.println("We have three types of paint: Ok, Better, and Great.\n");
+		JOptionPane.showMessageDialog(null,"Welcome to the Java Painting Company!");
+		JOptionPane.showMessageDialog(null,"We have three types of paint: Ok, Better, and Great.\n");
 		
 		// Listing prices to user
-		System.out.println("The prices for paint are:\n\n$3.50/sqft for Ok paint"
+		JOptionPane.showMessageDialog(null,"The prices for paint are:\n\n$3.50/sqft for Ok paint"
 						   			  			  + "\n$5.00/sqft for Better paint"
 						   			  			  + "\n$100.00/sqft for Great paint");
 		
 		// Asking user for name
-		System.out.print("\nFirst, what is your name?");
+		String userName = JOptionPane.showInputDialog("\nFirst, what is your name?");
 		
 		// Variable used to store user name
-		String userName = keyboard.nextLine();
+		//String userName = keyboard.nextLine();
 		
 		// Getting the user ready to input values
 		System.out.printf("\nHello %s! Lets get started! We will start with some measurements.\n",userName);
@@ -112,6 +112,7 @@ public class PaintingCompanyMain {
 		
 		// For loop used to add stylistic line separation
 		for (int i = 0; i < 17; ++i) {
+			
 			System.out.print("~*~");
 		}
 		
@@ -134,11 +135,14 @@ public class PaintingCompanyMain {
 		
 		// For loop used to add stylistic line separation
 		for (int i = 0; i < 17; ++i) {
+			
 			System.out.print("~*~");
 		}
 		
 		// Closing scanner
-		keyboard.close();
+		//keyboard.close();
+		
+		System.exit(0);
 		
 		// Standard exit
 		System.out.println("\n\nExiting...");
