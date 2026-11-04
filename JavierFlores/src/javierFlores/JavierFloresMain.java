@@ -32,6 +32,7 @@ public class JavierFloresMain {
 		System.out.println();
 		
 		//This is an example of concatenation.
+		System.out.println("\nMy major is " + major);
 		System.out.println("\nThis is my " + 3 + "rd semester at Dutchess Community College");
 		System.out.println("\nMy Experience with programming is " + pLanguages);
 		
