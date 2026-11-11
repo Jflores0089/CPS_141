@@ -140,7 +140,7 @@ public class PaintingCompanyMain {
 		}
 		
 		// Closing scanner
-		//keyboard.close();
+		keyboard.close();
 		
 		System.exit(0);
 		
