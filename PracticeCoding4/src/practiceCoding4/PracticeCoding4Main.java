@@ -32,6 +32,8 @@ public class PracticeCoding4Main {
 	   avg = sum/counter;
 	   
 	   System.out.printf("The average is %d",avg);
+	   
+	   keyboard.close();
 			
 			
 		

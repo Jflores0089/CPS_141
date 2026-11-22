@@ -58,6 +58,10 @@ public class Chapter2MiscTopicsMain {
 		System.out.printf("%s's age is %d and weight is %.2f",name, age, weight);
 		
 		
+//<<<<<<< Updated upstream
+//=======
+		
+//>>>>>>> Stashed changes
 		keyboard.close();
 		
 		// Standard exit

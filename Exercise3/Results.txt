@@ -1,0 +1,53 @@
+The temperature you have entered in Celsius is: 12.00°
+
+Temperature 1 read from file(Temps.txt) is: -1.00° Celsius
+Converted to Fahrenheit it is 30.20°
+
+
+Temperature 2 read from file(Temps.txt) is: 0.00° Celsius
+Converted to Fahrenheit it is 32.00°
+
+
+Temperature 3 read from file(Temps.txt) is: 4.10° Celsius
+Converted to Fahrenheit it is 39.38°
+
+
+Temperature 4 read from file(Temps.txt) is: 10.40° Celsius
+Converted to Fahrenheit it is 50.72°
+
+
+Temperature 5 read from file(Temps.txt) is: 16.00° Celsius
+Converted to Fahrenheit it is 60.80°
+
+
+Temperature 6 read from file(Temps.txt) is: 21.30° Celsius
+Converted to Fahrenheit it is 70.34°
+
+
+Temperature 7 read from file(Temps.txt) is: 24.50° Celsius
+Converted to Fahrenheit it is 76.10°
+
+
+Temperature 8 read from file(Temps.txt) is: 23.60° Celsius
+Converted to Fahrenheit it is 74.48°
+
+
+Temperature 9 read from file(Temps.txt) is: 20.10° Celsius
+Converted to Fahrenheit it is 68.18°
+
+
+Temperature 10 read from file(Temps.txt) is: 13.70° Celsius
+Converted to Fahrenheit it is 56.66°
+
+
+Temperature 11 read from file(Temps.txt) is: 7.70° Celsius
+Converted to Fahrenheit it is 45.86°
+
+
+Temperature 12 read from file(Temps.txt) is: 3.50° Celsius
+Converted to Fahrenheit it is 38.30°
+
+
+The average temperature of all temperatures read from file(Temps.txt) is: 11.99° Celsius
+
+The number of temperatures greater than the user's input was: 6
