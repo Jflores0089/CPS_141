@@ -1,4 +1,4 @@
-The temperature you have entered in Celsius is: 12.00°
+The temperature you have entered in Celsius is: 20.00°
 
 Temperature 1 read from file(Temps.txt) is: -1.00° Celsius
 Converted to Fahrenheit it is 30.20°
@@ -50,4 +50,4 @@ Converted to Fahrenheit it is 38.30°
 
 The average temperature of all temperatures read from file(Temps.txt) is: 11.99° Celsius
 
-The number of temperatures greater than the user's input was: 6
+The number of temperatures greater than the user's input was: 4

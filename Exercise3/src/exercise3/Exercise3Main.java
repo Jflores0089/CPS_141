@@ -29,109 +29,75 @@ public class Exercise3Main {
 	// Entry to our program.
 	public static void main(String[] args) throws FileNotFoundException {
 
-		// Creating Scanner Class in order to be able to take input from keyboard.
+		// Creating I/O Classes to take input from keyboard to read, write and store date to and from files.
 		Scanner keyboard = new Scanner(System.in);
 
-		// Creating File object that will store the reference to our file.
 		File tempsFile = new File("temps.txt");
 
-		// Creating Scanner Class that will read text from file.
 		Scanner fileTempNums = new Scanner(tempsFile);
 
-		// Creating PrintWriter Class that will write results and calculations to new
-		// file Results.txt
 		PrintWriter writeFile = new PrintWriter("Results.txt");
 
-		// Variable used to number each temperature.
-		int numOfTemp = 0;
+		
+		int numOfTemp = 0,		// Variable used to number each temperature.
+		    greaterTemps = 0,	// Variable that will run a counter of all times temperature in file was greater than the users input.
+		    tempCount = 0;		// Counter variable that will be used to store the number of temperatures recorded.
 
-		// Variable that will run a counter of all times temperature in file was greater
-		// than the users input.
-		int greaterTemps = 0;
-
-		// Variable that will hold the result of the average temperature calculation.
-		double avgTemp = 0;
-
-		// Counter variable that will be used to store the number of temperatures
-		// recorded.
-		int tempCount = 0;
-
-		// Variable that will hold a running total of all the temperatures.
-		double totalTemps = 0;
-
-		// Variable that will hold a temperature as it is read from the file.
-		double currentFileTemp = 0;
-
-		// Variable that will hold temperature that user inputs.
-		double userTemp = 0;
-
-		// Variable that will hold converted temperature from Celsius to Fahrenheit.
-		double fahrenheit = 0;
-
+		
+		double avgTemp = 0,			// Variable that will hold the result of the average temperature calculation.
+			   totalTemps = 0,		// Variable that will hold a running total of all the temperatures.
+			   currentFileTemp = 0, // Variable that will hold a temperature as it is read from the file.
+			   userTemp = 0,		// Variable that will hold temperature that user inputs.
+		  	   fahrenheit = 0;		// Variable that will hold converted temperature from Celsius to Fahrenheit.
+		
 		// do-while loop that we will use to validate user's input.
 		do {
-			// Prompting user to enter a valid temperature.
+			
 			System.out.print("Hello!\n\nPlease enter a temperature in Celsius greater than 0: ");
 
-			// Variable that will hold user temperature.
 			userTemp = keyboard.nextDouble();
 
 		} while (userTemp <= 0);
 
-		// Echoing the user's input.
+		// Echoing the user's input to console and file.
 		System.out.printf("\nThe temperature you have entered in Celsius is: %.2f°\n", userTemp);
 
-		// Writing to file the user's input.
 		writeFile.printf("The temperature you have entered in Celsius is: %.2f°\n", userTemp);
 
-		// while loop used to read text from file, and print/write to both console and
-		// file.
+		// This block of code read temperatures from a given file, counts the number of temperatures, averages them,
+		// converts from Celsius to Fahrenheit and compares that to the temperature entered by user then prints results.
 		while (fileTempNums.hasNext()) {
-			// Incrementing our counter to number our temperatures.
+			
 			numOfTemp++;
 
-			// Variable that holds temperature that was read and assigns it to variable.
 			currentFileTemp = fileTempNums.nextDouble();
 
-			// Taking current temperature read from file and converting from Celsius to
-			// Fahrenheit.
 			fahrenheit = cToF(currentFileTemp);
 
-			// Printing results from what is read from file and converted to Fahrenheit.
+			
 			System.out.printf("\nTemperature %d read from file(Temps.txt) is: %.2f° Celsius\n"
 					+ "Converted to Fahrenheit it is %.2f°\n\n", numOfTemp, currentFileTemp, fahrenheit);
 
-			// Writing results from what is read from file and converted to Fahrenheit.
+			
 			writeFile.printf("\nTemperature %d read from file(Temps.txt) is: %.2f° Celsius\n"
 					+ "Converted to Fahrenheit it is %.2f°\n\n", numOfTemp, currentFileTemp, fahrenheit);
 
-			// If statement used to decide if counter should be increased for number of
-			// temperatures greater than
-			// users input.
 			if (userTemp < currentFileTemp) {
 
-				// Counter that only increments when temperature from file is greater than
-				// temperature entered by user.
 				greaterTemps++;
 			}
-			// Running total counter being incremented by 1 for every temperature read.
+			
 			tempCount++;
 
-			// Running total being updated every iteration with the most recent temperature
-			// being added to running total.
 			totalTemps += currentFileTemp;
 		}
-		// Calculation that outputs the average of all temperatures read from file.
+		
 		avgTemp = totalTemps / tempCount;
 
-		// Printing to console results of average calculation as well as number of times
-		// file temperatures were greater,
-		// as well as number of times file temperatures were greater than users input.
+		// Printing output to both console and file.
 		System.out.printf("\nThe average temperature of all temperatures read from file(Temps.txt) is: %.2f° Celsius\n"
 				+ "\nThe number of temperatures greater than the user's input was: %d\n", avgTemp, greaterTemps);
 
-		// Writing to Results.txt the outcome of average calculation,
-		// as well as number of times file temperatures were greater than users input.
 		writeFile.printf("\nThe average temperature of all temperatures read from file(Temps.txt) is: %.2f° Celsius\n"
 				+ "\nThe number of temperatures greater than the user's input was: %d\n", avgTemp, greaterTemps);
 
